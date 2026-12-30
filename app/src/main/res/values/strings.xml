@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ArkDeck</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_store">Store</string>
+    <string name="nav_achievements">Conquistas</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="controller_connected">Controle conectado</string>
+    <string name="controller_disconnected">Modo toque</string>
+    <string name="hint_confirm">A · Abrir</string>
+    <string name="hint_back">B · Voltar</string>
+    <string name="hint_tabs">L1/R1 · Abas</string>
+    <string name="hint_favorite">Y · Favorito</string>
+    <string name="hint_download">X · Baixar</string>
+    <string name="store_title">WebRCade Store</string>
+    <string name="store_subtitle">Carregue feeds JSON para baixar ROMs diretamente</string>
+    <string name="store_import_url">Importar por URL</string>
+    <string name="store_import_file">Abrir JSON local</string>
+    <string name="library_empty_title">Sua estante está vazia</string>
+    <string name="library_empty_desc">Adicione um feed JSON na aba Store ou importe uma ROM local para começar a jogar.</string>
+    <string name="ra_title">RetroAchievements</string>
+    <string name="ra_not_configured">Conecte sua conta</string>
+    <string name="settings_title">Console &amp; Emulação</string>
+    <string name="cd_app_logo">Logotipo ArkDeck</string>
+    <string name="cd_game_cover">Capa do jogo</string>
+    <string name="cd_hero_banner">Banner do console</string>
+    <string name="cd_achievement_badge">Insígnia da conquista</string>
+</resources>

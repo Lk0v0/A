@@ -1,0 +1,6 @@
+{
+  "name": "ArkDeck",
+  "description": "Console frontend nativo Android com suporte a controles, Store de feeds JSON WebRCade, RetroAchievements e emulação nativa sem WebGL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
