@@ -297,7 +297,7 @@ fun SettingsScreen(
                     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text("Build automático no GitHub", style = MaterialTheme.typography.titleSmall)
                         Text(
-                            "O workflow .github/workflows/android-build.yml já está incluído no projeto para compilar e gerar o arquivo app-debug.apk automaticamente a cada push ou execução manual.",
+                            "O workflow .github/workflows/build-apk.yml já está incluído no projeto para compilar e gerar o arquivo app-debug.apk automaticamente a cada push ou execução manual.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
